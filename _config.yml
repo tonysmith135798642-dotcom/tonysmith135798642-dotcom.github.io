@@ -1,0 +1,8 @@
+title: 嵌入式 Linux 实验笔记
+description: 记录 Linux 驱动与内核实验的步骤、结果和调试过程。
+lang: zh-CN
+url: https://tonysmith135798642-dotcom.github.io
+theme: minima
+header_pages:
+  - articles.md
+  - projects.md
